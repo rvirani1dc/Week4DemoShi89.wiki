@@ -6,8 +6,8 @@ Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
 
 ### Group Members
 
-|Group Member|Responsibilities/Roles|Github Username|
-|--|--|--|--|
+|Group Member| Responsibilities/Roles|Github Username|
+|--|--|--|
 |Catherine|Responsible for User and Car Entity|catherina|
 |Krishna|Responsible for Analytics Dashboard, Rentals and Database|Github Username|
 |Vlad|Project - Leader: Group Buys, Web Services for Rental, Integration with Uber|Github Username|
