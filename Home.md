@@ -12,3 +12,4 @@ Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
 |Krishna|Responsible for Analytics Dashboard, Rentals and Database|Github Username|
 |Vlad|Project - Leader: Group Buys, Web Services for Rental, Integration with Uber|Github Username|
 
+![](https://github.com/rvirani1dc/Week4DemoShi89/blob/7b58faa25aef80ea337ec8d33c470a40d6412605/doc/img/usecase.png)
